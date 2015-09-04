@@ -5,3 +5,6 @@ Some notes about VW...
 * Interesting input format
   * Can tag instances
   * Naturally sparse
+* Hashing trick
+  * Normally, N documents -> N large (sparse) vectors of dimensionality M. Do not know M unless a pass is made through the data.
+  * Instead, have some hash function h() which maps strings to some vector of small and fixed size M  
