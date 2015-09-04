@@ -8,3 +8,4 @@ Some notes about VW...
 * Hashing trick
   * Normally, N documents -> N large (sparse) vectors of dimensionality M. Do not know M unless a pass is made through the data.
   * Instead, have some hash function h() which maps strings to some vector of small and fixed size M  
+  * Growing hash table + collision resolution vs bounded hash table + no resolution
